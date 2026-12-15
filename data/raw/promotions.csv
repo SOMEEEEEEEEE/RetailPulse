@@ -1,0 +1,9 @@
+promo_id,category,start_week,end_week,offer
+P01,Snacks,2026-08-03,2026-08-10,20% off
+P02,Produce,2026-08-10,2026-08-10,15% off
+P03,Beverages,2026-08-17,2026-08-24,Buy one get one
+P04,Bakery,2026-08-24,2026-08-24,5% off
+P05,Dairy,2026-08-31,2026-09-07,10% off
+P06,Snacks,2026-09-14,2026-09-21,30% off
+P07,Produce,2026-09-21,2026-09-21,25% off
+P08,Beverages,2026-09-28,2026-09-28,10% off

@@ -1,0 +1,13 @@
+store_id,store_name,city,format
+1,Clintonville,Columbus,Neighborhood
+2,German Village,Columbus,Neighborhood
+3,Hilliard,Columbus,Superstore
+4,Westerville,Columbus,Superstore
+5,Kettering,Dayton,Superstore
+6,Oakwood,Dayton,Neighborhood
+7,Hyde Park,Cincinnati,Neighborhood
+8,Mariemont,Cincinnati,Neighborhood
+9,Blue Ash,Cincinnati,Superstore
+10,Lakewood,Cleveland,Superstore
+11,Tremont,Cleveland,Neighborhood
+12,Shaker Heights,Cleveland,Superstore

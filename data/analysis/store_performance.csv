@@ -1,0 +1,13 @@
+store_id,revenue,units,store_name,city,format,revenue_share
+3,690730.63,175587,Hilliard,Columbus,Superstore,11.444108164436493
+12,687154.69,174656,Shaker Heights,Cleveland,Superstore,11.38486156037387
+4,678120.13,172403,Westerville,Columbus,Superstore,11.235175883544843
+5,653032.3099999999,165191,Kettering,Dayton,Superstore,10.819517864021496
+9,637142.5700000001,162084,Blue Ash,Cincinnati,Superstore,10.556254740356671
+10,567375.36,144056,Lakewood,Cleveland,Superstore,9.400343212919477
+2,409210.59,103977,German Village,Columbus,Neighborhood,6.779850278237805
+1,386806.07,98238,Clintonville,Columbus,Neighborhood,6.408649495883212
+6,335509.4,84946,Oakwood,Dayton,Neighborhood,5.558760096950079
+8,334391.25,85064,Mariemont,Cincinnati,Neighborhood,5.540234453250068
+7,328897.14,83535,Hyde Park,Cincinnati,Neighborhood,5.4492073778946395
+11,327317.57,83228,Tremont,Cleveland,Neighborhood,5.423036872131345

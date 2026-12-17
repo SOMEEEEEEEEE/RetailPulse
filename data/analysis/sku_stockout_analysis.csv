@@ -1,0 +1,9 @@
+sku,total_checks,in_stock,out_of_stock,missing,valid_checks,stockout_rate
+Whole milk 1 gal,50,39,9,2,48,18.75
+Sparkling water 12 pk,51,44,7,0,51,13.73
+Bananas 2 lb,51,43,6,2,49,12.24
+Romaine hearts,50,37,5,8,42,11.9
+Sourdough loaf,50,41,5,4,46,10.87
+Tortilla chips,49,40,4,5,44,9.09
+Greek yogurt 32 oz,51,46,3,2,49,6.12
+Cold brew 32 oz,54,45,2,7,47,4.26

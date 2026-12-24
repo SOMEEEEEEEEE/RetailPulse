@@ -1,97 +1,97 @@
-store_id,sku,total_checks,out_of_stock,missing,latest_check,valid_checks,stockout_rate,latest_status,risk_score,priority,recommended_action
-5,Romaine hearts,4,2,0,2026-09-22,4,50.0,Out of stock,7,High,Urgent stock check and investigate replenishment
-6,Sourdough loaf,5,2,0,2026-09-22,5,40.0,Out of stock,7,High,Urgent stock check and investigate replenishment
-3,Romaine hearts,4,1,0,2026-09-22,4,25.0,Out of stock,5,High,Urgent stock check and investigate replenishment
-6,Bananas 2 lb,4,1,0,2026-09-22,4,25.0,Out of stock,5,High,Urgent stock check and investigate replenishment
-7,Sparkling water 12 pk,4,1,0,2026-09-22,4,25.0,Out of stock,5,High,Urgent stock check and investigate replenishment
-8,Bananas 2 lb,4,1,0,2026-09-22,4,25.0,Out of stock,5,High,Urgent stock check and investigate replenishment
-9,Tortilla chips,4,1,0,2026-09-22,4,25.0,Out of stock,5,High,Urgent stock check and investigate replenishment
-9,Whole milk 1 gal,4,1,0,2026-09-22,4,25.0,Out of stock,5,High,Urgent stock check and investigate replenishment
-5,Greek yogurt 32 oz,4,3,0,2026-09-22,4,75.0,In stock,4,High,Review recurring stockouts and replenishment
-5,Sparkling water 12 pk,6,4,0,2026-09-22,6,66.66666666666666,In stock,4,High,Review recurring stockouts and replenishment
-5,Whole milk 1 gal,4,2,0,2026-09-22,4,50.0,In stock,4,High,Review recurring stockouts and replenishment
-7,Whole milk 1 gal,4,2,0,2026-09-22,4,50.0,In stock,4,High,Review recurring stockouts and replenishment
-2,Tortilla chips,4,1,1,2026-09-22,3,33.33333333333333,,2,Medium,Review stock status and monitor
-7,Sourdough loaf,4,1,1,2026-09-22,3,33.33333333333333,In stock,2,Medium,Review stock status and monitor
-10,Whole milk 1 gal,4,1,1,2026-09-22,3,33.33333333333333,,2,Medium,Review stock status and monitor
-1,Bananas 2 lb,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Review stock status and monitor
-1,Sparkling water 12 pk,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Review stock status and monitor
-2,Whole milk 1 gal,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Review stock status and monitor
-3,Cold brew 32 oz,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Review stock status and monitor
-4,Whole milk 1 gal,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Review stock status and monitor
-5,Bananas 2 lb,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Review stock status and monitor
-5,Sourdough loaf,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Review stock status and monitor
-5,Tortilla chips,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Review stock status and monitor
-6,Romaine hearts,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Review stock status and monitor
-7,Bananas 2 lb,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Review stock status and monitor
-7,Romaine hearts,5,1,1,2026-09-22,4,25.0,In stock,2,Medium,Review stock status and monitor
-7,Tortilla chips,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Review stock status and monitor
-9,Cold brew 32 oz,5,1,1,2026-09-22,4,25.0,In stock,2,Medium,Review stock status and monitor
-9,Sparkling water 12 pk,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Review stock status and monitor
-12,Bananas 2 lb,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Review stock status and monitor
-12,Whole milk 1 gal,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Review stock status and monitor
-9,Sourdough loaf,5,1,0,2026-09-22,5,20.0,In stock,0,Low,Routine inventory monitoring
-1,Cold brew 32 oz,5,0,0,2026-09-22,5,0.0,In stock,0,Low,Routine inventory monitoring
-1,Greek yogurt 32 oz,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-1,Romaine hearts,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-1,Sourdough loaf,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-1,Tortilla chips,5,0,0,2026-09-22,5,0.0,In stock,0,Low,Routine inventory monitoring
-1,Whole milk 1 gal,5,0,0,2026-09-22,5,0.0,In stock,0,Low,Routine inventory monitoring
-2,Bananas 2 lb,5,0,0,2026-09-22,5,0.0,In stock,0,Low,Routine inventory monitoring
-2,Cold brew 32 oz,5,0,0,2026-09-22,5,0.0,In stock,0,Low,Routine inventory monitoring
-2,Greek yogurt 32 oz,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-2,Romaine hearts,4,0,1,2026-09-22,3,0.0,In stock,0,Low,Routine inventory monitoring
-2,Sourdough loaf,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-2,Sparkling water 12 pk,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-3,Bananas 2 lb,5,0,0,2026-09-22,5,0.0,In stock,0,Low,Routine inventory monitoring
-3,Greek yogurt 32 oz,4,0,1,2026-09-22,3,0.0,,0,Low,Routine inventory monitoring
-3,Sourdough loaf,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-3,Sparkling water 12 pk,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-3,Tortilla chips,4,0,1,2026-09-22,3,0.0,In stock,0,Low,Routine inventory monitoring
-3,Whole milk 1 gal,5,0,0,2026-09-22,5,0.0,In stock,0,Low,Routine inventory monitoring
-4,Bananas 2 lb,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-4,Cold brew 32 oz,5,0,0,2026-09-22,5,0.0,In stock,0,Low,Routine inventory monitoring
-4,Greek yogurt 32 oz,5,0,0,2026-09-22,5,0.0,In stock,0,Low,Routine inventory monitoring
-4,Romaine hearts,4,0,1,2026-09-22,3,0.0,In stock,0,Low,Routine inventory monitoring
-4,Sourdough loaf,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-4,Sparkling water 12 pk,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-4,Tortilla chips,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-5,Cold brew 32 oz,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-6,Cold brew 32 oz,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-6,Greek yogurt 32 oz,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-6,Sparkling water 12 pk,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-6,Tortilla chips,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-6,Whole milk 1 gal,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-7,Cold brew 32 oz,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-7,Greek yogurt 32 oz,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-8,Cold brew 32 oz,5,0,2,2026-09-22,3,0.0,In stock,0,Low,Routine inventory monitoring
-8,Greek yogurt 32 oz,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-8,Romaine hearts,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-8,Sourdough loaf,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-8,Sparkling water 12 pk,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-8,Tortilla chips,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-8,Whole milk 1 gal,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-9,Bananas 2 lb,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-9,Greek yogurt 32 oz,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-9,Romaine hearts,4,0,1,2026-09-22,3,0.0,In stock,0,Low,Routine inventory monitoring
-10,Bananas 2 lb,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-10,Cold brew 32 oz,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-10,Greek yogurt 32 oz,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-10,Romaine hearts,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-10,Sourdough loaf,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-10,Sparkling water 12 pk,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-10,Tortilla chips,4,0,1,2026-09-22,3,0.0,In stock,0,Low,Routine inventory monitoring
-11,Bananas 2 lb,5,0,2,2026-09-22,3,0.0,,0,Low,Routine inventory monitoring
-11,Greek yogurt 32 oz,4,0,1,2026-09-22,3,0.0,In stock,0,Low,Routine inventory monitoring
-11,Romaine hearts,5,0,4,2026-09-22,1,0.0,,0,Low,Routine inventory monitoring
-11,Sourdough loaf,4,0,2,2026-09-22,2,0.0,In stock,0,Low,Routine inventory monitoring
-11,Sparkling water 12 pk,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-11,Tortilla chips,4,0,2,2026-09-22,2,0.0,,0,Low,Routine inventory monitoring
-11,Whole milk 1 gal,4,0,1,2026-09-22,3,0.0,In stock,0,Low,Routine inventory monitoring
-12,Cold brew 32 oz,5,0,0,2026-09-22,5,0.0,In stock,0,Low,Routine inventory monitoring
-12,Greek yogurt 32 oz,6,0,0,2026-09-22,6,0.0,In stock,0,Low,Routine inventory monitoring
-12,Romaine hearts,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-12,Sourdough loaf,4,0,1,2026-09-22,3,0.0,In stock,0,Low,Routine inventory monitoring
-12,Sparkling water 12 pk,5,0,0,2026-09-22,5,0.0,In stock,0,Low,Routine inventory monitoring
-12,Tortilla chips,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Routine inventory monitoring
-11,Cold brew 32 oz,4,0,4,2026-09-22,0,,,0,Low,Routine inventory monitoring
+store_id,sku,total_checks,out_of_stock,missing,latest_check,valid_checks,stockout_rate,latest_status,risk_score,priority,data_quality_flag,recommended_action
+5,Romaine hearts,4,2,0,2026-09-22,4,50.0,Out of stock,7,High,Complete,Urgent stock check and investigate replenishment
+6,Sourdough loaf,5,2,0,2026-09-22,5,40.0,Out of stock,7,High,Complete,Urgent stock check and investigate replenishment
+3,Romaine hearts,4,1,0,2026-09-22,4,25.0,Out of stock,5,High,Complete,Urgent stock check and investigate replenishment
+6,Bananas 2 lb,4,1,0,2026-09-22,4,25.0,Out of stock,5,High,Complete,Urgent stock check and investigate replenishment
+7,Sparkling water 12 pk,4,1,0,2026-09-22,4,25.0,Out of stock,5,High,Complete,Urgent stock check and investigate replenishment
+8,Bananas 2 lb,4,1,0,2026-09-22,4,25.0,Out of stock,5,High,Complete,Urgent stock check and investigate replenishment
+9,Tortilla chips,4,1,0,2026-09-22,4,25.0,Out of stock,5,High,Complete,Urgent stock check and investigate replenishment
+9,Whole milk 1 gal,4,1,0,2026-09-22,4,25.0,Out of stock,5,High,Complete,Urgent stock check and investigate replenishment
+5,Greek yogurt 32 oz,4,3,0,2026-09-22,4,75.0,In stock,4,High,Complete,Review recurring stockouts and replenishment
+5,Sparkling water 12 pk,6,4,0,2026-09-22,6,66.66666666666666,In stock,4,High,Complete,Review recurring stockouts and replenishment
+5,Whole milk 1 gal,4,2,0,2026-09-22,4,50.0,In stock,4,High,Complete,Review recurring stockouts and replenishment
+7,Whole milk 1 gal,4,2,0,2026-09-22,4,50.0,In stock,4,High,Complete,Review recurring stockouts and replenishment
+2,Tortilla chips,4,1,1,2026-09-22,3,33.33333333333333,,2,Medium,Review Required,Verify stock data before making replenishment decisions
+7,Sourdough loaf,4,1,1,2026-09-22,3,33.33333333333333,In stock,2,Medium,Complete,Review stock status and monitor
+10,Whole milk 1 gal,4,1,1,2026-09-22,3,33.33333333333333,,2,Medium,Review Required,Verify stock data before making replenishment decisions
+1,Bananas 2 lb,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Complete,Review stock status and monitor
+1,Sparkling water 12 pk,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Complete,Review stock status and monitor
+2,Whole milk 1 gal,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Complete,Review stock status and monitor
+3,Cold brew 32 oz,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Complete,Review stock status and monitor
+4,Whole milk 1 gal,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Complete,Review stock status and monitor
+5,Bananas 2 lb,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Complete,Review stock status and monitor
+5,Sourdough loaf,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Complete,Review stock status and monitor
+5,Tortilla chips,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Complete,Review stock status and monitor
+6,Romaine hearts,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Complete,Review stock status and monitor
+7,Bananas 2 lb,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Complete,Review stock status and monitor
+7,Romaine hearts,5,1,1,2026-09-22,4,25.0,In stock,2,Medium,Complete,Review stock status and monitor
+7,Tortilla chips,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Complete,Review stock status and monitor
+9,Cold brew 32 oz,5,1,1,2026-09-22,4,25.0,In stock,2,Medium,Complete,Review stock status and monitor
+9,Sparkling water 12 pk,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Complete,Review stock status and monitor
+12,Bananas 2 lb,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Complete,Review stock status and monitor
+12,Whole milk 1 gal,4,1,0,2026-09-22,4,25.0,In stock,2,Medium,Complete,Review stock status and monitor
+9,Sourdough loaf,5,1,0,2026-09-22,5,20.0,In stock,0,Low,Complete,Routine inventory monitoring
+1,Cold brew 32 oz,5,0,0,2026-09-22,5,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+1,Greek yogurt 32 oz,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+1,Romaine hearts,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+1,Sourdough loaf,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+1,Tortilla chips,5,0,0,2026-09-22,5,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+1,Whole milk 1 gal,5,0,0,2026-09-22,5,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+2,Bananas 2 lb,5,0,0,2026-09-22,5,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+2,Cold brew 32 oz,5,0,0,2026-09-22,5,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+2,Greek yogurt 32 oz,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+2,Romaine hearts,4,0,1,2026-09-22,3,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+2,Sourdough loaf,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+2,Sparkling water 12 pk,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+3,Bananas 2 lb,5,0,0,2026-09-22,5,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+3,Greek yogurt 32 oz,4,0,1,2026-09-22,3,0.0,,0,Low,Review Required,Verify stock data before making replenishment decisions
+3,Sourdough loaf,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+3,Sparkling water 12 pk,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+3,Tortilla chips,4,0,1,2026-09-22,3,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+3,Whole milk 1 gal,5,0,0,2026-09-22,5,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+4,Bananas 2 lb,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+4,Cold brew 32 oz,5,0,0,2026-09-22,5,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+4,Greek yogurt 32 oz,5,0,0,2026-09-22,5,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+4,Romaine hearts,4,0,1,2026-09-22,3,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+4,Sourdough loaf,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+4,Sparkling water 12 pk,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+4,Tortilla chips,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+5,Cold brew 32 oz,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+6,Cold brew 32 oz,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+6,Greek yogurt 32 oz,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+6,Sparkling water 12 pk,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+6,Tortilla chips,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+6,Whole milk 1 gal,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+7,Cold brew 32 oz,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+7,Greek yogurt 32 oz,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+8,Cold brew 32 oz,5,0,2,2026-09-22,3,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+8,Greek yogurt 32 oz,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+8,Romaine hearts,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+8,Sourdough loaf,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+8,Sparkling water 12 pk,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+8,Tortilla chips,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+8,Whole milk 1 gal,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+9,Bananas 2 lb,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+9,Greek yogurt 32 oz,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+9,Romaine hearts,4,0,1,2026-09-22,3,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+10,Bananas 2 lb,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+10,Cold brew 32 oz,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+10,Greek yogurt 32 oz,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+10,Romaine hearts,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+10,Sourdough loaf,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+10,Sparkling water 12 pk,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+10,Tortilla chips,4,0,1,2026-09-22,3,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+11,Bananas 2 lb,5,0,2,2026-09-22,3,0.0,,0,Low,Review Required,Verify stock data before making replenishment decisions
+11,Greek yogurt 32 oz,4,0,1,2026-09-22,3,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+11,Romaine hearts,5,0,4,2026-09-22,1,0.0,,0,Low,Review Required,Verify stock data before making replenishment decisions
+11,Sourdough loaf,4,0,2,2026-09-22,2,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+11,Sparkling water 12 pk,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+11,Tortilla chips,4,0,2,2026-09-22,2,0.0,,0,Low,Review Required,Verify stock data before making replenishment decisions
+11,Whole milk 1 gal,4,0,1,2026-09-22,3,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+12,Cold brew 32 oz,5,0,0,2026-09-22,5,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+12,Greek yogurt 32 oz,6,0,0,2026-09-22,6,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+12,Romaine hearts,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+12,Sourdough loaf,4,0,1,2026-09-22,3,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+12,Sparkling water 12 pk,5,0,0,2026-09-22,5,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+12,Tortilla chips,4,0,0,2026-09-22,4,0.0,In stock,0,Low,Complete,Routine inventory monitoring
+11,Cold brew 32 oz,4,0,4,2026-09-22,0,,,0,Low,Review Required,Verify stock data before making replenishment decisions

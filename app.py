@@ -35,7 +35,11 @@ sku_stockout = pd.read_csv(
     DATA_DIR / "sku_stockout_analysis.csv"
 )
 
-# 4.1 Extract KPI values
+replenishment = pd.read_csv(
+    DATA_DIR / "replenishment_recommendations.csv"
+)
+
+# 4. Extract KPI values
 total_revenue = sales_kpis.loc[
     sales_kpis["Metric"] == "Total Revenue", "Value"
 ].iloc[0]
@@ -47,6 +51,16 @@ total_units = sales_kpis.loc[
 avg_price = sales_kpis.loc[
     sales_kpis["Metric"] == "Average Selling Price", "Value"
 ].iloc[0]
+
+review_required = (
+    replenishment["data_quality_flag"] == "Review Required"
+).sum()
+
+stores_affected = replenishment.loc[
+    replenishment["data_quality_flag"] == "Review Required",
+    "store_id"
+].nunique()
+
 
 # 4.2 Extract inventory KPIs
 def get_inventory_value(metric):
@@ -258,5 +272,73 @@ st.plotly_chart(
 with st.expander("View Detailed SKU Data"):
     st.dataframe(
         sku_stockout,
+        use_container_width=True
+    )
+
+# 14. Data Quality Overview
+st.divider()
+st.header("Data Quality Overview")
+
+col1, col2 = st.columns(2)
+
+col1.metric(
+    "Records Requiring Review",
+    f"{review_required}"
+)
+
+col2.metric(
+    "Stores Affected",
+    f"{stores_affected}"
+)
+
+st.subheader("Data Quality Issues by Store")
+
+store_data_quality = (
+    replenishment[
+        replenishment["data_quality_flag"] == "Review Required"
+    ]
+    .groupby("store_id")
+    .size()
+    .reset_index(name="review_required")
+)
+
+fig_quality = px.bar(
+    store_data_quality.sort_values(
+        "review_required", ascending=False
+    ),
+    x="store_id",
+    y="review_required",
+    text_auto=True,
+    title="Records Requiring Review by Store",
+    labels={
+        "store_id": "Store",
+        "review_required": "Records Requiring Review"
+    }
+)
+
+fig_quality.update_xaxes(
+    tickmode="linear",
+    tick0=1,
+    dtick=1
+)
+
+st.plotly_chart(
+    fig_quality,
+    use_container_width=True
+)
+
+with st.expander("View Records Requiring Review"):
+
+    review_records = replenishment[
+        replenishment["data_quality_flag"] == "Review Required"
+    ].copy()
+
+    review_records["latest_status"] = (
+        review_records["latest_status"]
+        .fillna("Missing / Review Required")
+    )
+
+    st.dataframe(
+        review_records,
         use_container_width=True
     )
